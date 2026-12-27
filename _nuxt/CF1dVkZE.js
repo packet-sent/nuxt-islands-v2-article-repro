@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,P as i,f as n,ft as r}from"#entry";import{t}from"./BkZmnKCZ.js";var a=Object.assign({__name:`article-with-slot`,setup(a){let{path:o}=n();return(n,a)=>(e(),i(t,{name:`ArticleBodyWithSlot`,props:{path:r(o)}},null,8,[`props`]))}},{__name:`article-with-slot`});export{a as default};

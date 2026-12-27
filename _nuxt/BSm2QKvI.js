@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,P as r,f as n}from"#entry";import{t}from"./BkZmnKCZ.js";var i=Object.assign({__name:`article-stable-props`,setup(i){let{path:a}=n(),o={path:a};return(n,i)=>(e(),r(t,{name:`ArticleBody`,props:o}))}},{__name:`article-stable-props`});export{i as default};

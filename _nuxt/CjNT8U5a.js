@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,I as r,N as n,t}from"#entry";var i=Object.assign(t({},[[`render`,function(t,i){return e(),r(`main`,null,[...i[0]||=[n(`h1`,null,`About`,-1)]])}]]),{__name:`about`});export{i as default};

@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{$ as e,I as s,N as a,R as o,it as i,n,r,t}from"#entry";var c=Object.assign(t({},[[`render`,function(t,c){return e(),s(`main`,null,[c[3]||=a(`h1`,null,`Home`,-1),r(n,{to:`/article`},{default:i(()=>[...c[0]||=[o(`Article`,-1)]]),_:1}),r(n,{to:`/article-with-slot`},{default:i(()=>[...c[1]||=[o(`Article with slot`,-1)]]),_:1}),r(n,{to:`/article-stable-props`},{default:i(()=>[...c[2]||=[o(`Article with stable props`,-1)]]),_:1})])}]]),{__name:`index`});export{c as default};
